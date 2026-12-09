@@ -1,0 +1,11 @@
+lcd16x2.c:11:13:LCD_DelayUs	24	static
+lcd16x2.c:21:13:LCD_PulseEnable	8	static
+lcd16x2.c:29:13:LCD_WriteNibble	16	static
+lcd16x2.c:38:13:LCD_SendByte	16	static
+lcd16x2.c:51:13:LCD_SendCmd	16	static
+lcd16x2.c:56:13:LCD_SendData	16	static
+lcd16x2.c:61:6:LCD16X2_Init	8	static
+lcd16x2.c:88:6:LCD16X2_Clear	8	static
+lcd16x2.c:94:6:LCD16X2_SetCursor	24	static
+lcd16x2.c:104:6:LCD16X2_Print	24	static
+lcd16x2.c:120:6:LCD16X2_DisplayStatus	80	static

@@ -1,0 +1,4 @@
+freertos_app.c:23:13:Task_Sensors	48	static
+freertos_app.c:42:13:Task_Fatigue	112	static
+freertos_app.c:66:13:Task_AlertOutput	120	static
+freertos_app.c:94:6:AppRTOS_Init	32	static

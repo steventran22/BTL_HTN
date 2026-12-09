@@ -1,0 +1,2 @@
+freertos.c:63:6:vApplicationGetIdleTaskMemory	24	static
+freertos.c:74:6:MX_FREERTOS_Init	4	static

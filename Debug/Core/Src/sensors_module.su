@@ -1,0 +1,7 @@
+sensors_module.c:48:17:Read_HeadAngle_ADC	16	static
+sensors_module.c:67:14:Convert_AdcToAngleDeg	16	static
+sensors_module.c:72:13:Update_EyeButton	24	static
+sensors_module.c:92:6:Sensors_Init	16	static
+sensors_module.c:123:6:Sensors_Update	40	static,ignoring_inline_asm
+sensors_module.c:167:6:Sensors_TIM3_IC_Callback	40	static
+sensors_module.c:228:6:Sensors_TIM3_PeriodElapsed_Callback	16	static
