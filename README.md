@@ -5,7 +5,7 @@
 
 ## 1. Giới thiệu
 
-Dự án thiết kế và mô phỏng hệ thống nhúng thời gian thực giám sát dấu hiệu buồn ngủ/mệt mỏi của tài xế trên vi điều khiển **STM32F103C6** vận hành trên nhân **FreeRTOS**. Hệ thống thu thập đồng thời 3 tín hiệu sinh lý – hành vi (trạng thái nhắm mắt, góc nghiêng/gục đầu và nhịp tim), áp dụng bộ lọc khử nhiễu, chấm điểm mệt mỏi theo thang $0 \div 100$ và kích hoạt cảnh báo đa kênh qua **LED**, **Buzzer**, **LCD 16×2** và **UART**.
+Dự án thiết kế và mô phỏng hệ thống nhúng thời gian thực giám sát dấu hiệu buồn ngủ/mệt mỏi của tài xế trên vi điều khiển **STM32F103C6** vận hành trên nhân **FreeRTOS**. Hệ thống thu thập đồng thời 3 tín hiệu sinh lý – hành vi (trạng thái nhắm mắt, góc nghiêng/gục đầu và nhịp tim), áp dụng bộ lọc khử nhiễu, chấm điểm mệt mỏi theo thang $0 - 100$ và kích hoạt cảnh báo đa kênh qua **LED**, **Buzzer**, **LCD 16×2** và **UART**.
 
 - **Mã nguồn (GitHub):** [https://github.com/steventran22/BTL-HTN](https://github.com/steventran22/BTL_HTN)
 - **Video mô phỏng Proteus:** [Xem trên Google Drive](https://drive.google.com/file/d/1bbymHGuz03U_XTWGdE4hgAeLDGUmpUM-/view?usp=sharing)
