@@ -1,10 +1,5 @@
 # Hệ thống Giám sát và Cảnh báo Buồn ngủ, Mệt mỏi cho Tài xế 
 
-[![MCU](https://img.shields.io/badge/MCU-STM32F103C6-03234B?logo=stmicroelectronics)](https://www.st.com/resource/en/datasheet/stm32f103c6.pdf)
-[![RTOS](https://img.shields.io/badge/RTOS-FreeRTOS%20V10.0.1-green)](https://www.freertos.org/)
-[![IDE](https://img.shields.io/badge/IDE-STM32CubeIDE-blue)](https://www.st.com/en/development-tools/stm32cubeide.html)
-[![Simulation](https://img.shields.io/badge/Simulation-Proteus-orange)]()
-
 
 ---
 
